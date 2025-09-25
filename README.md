@@ -51,9 +51,6 @@ Here are some of my latest activities on GitHub:
 - **Pushed commits** to [Portfolio](https://github.com/nitin811/Portfolio) - Recent updates made on the main branch.  
 - **Pushed commits** to [Weather-Forecast](https://github.com/nitin811/Weather-Forecast) - Added new features and fixed bugs.
 
-## Latest Blog Posts
-
-Check out my [blog](https://nitintiwari.netlify.app) for insights and articles on technology and coding!
 
 ## Connect with Me
 
